@@ -7,7 +7,10 @@
 Google Quick, Draw! 28x28 낙서 15종을 numpy로만 구현한 MLP로 분류했습니다. 학습과 선택에 쓰지 않은 처음 보는 그림 6,600장에서 **정확도 88.55%** 가 나왔습니다 ([`6번_5주차.ipynb`](6번_5주차.ipynb) 셀 98).
 
 - 데모 UI: [`최종제출/draw_tester.html`](최종제출/draw_tester.html). 브라우저에서 열면 바로 실행되고, 학습된 가중치가 파일 안에 들어 있습니다.
-- 시연 영상, 스크린샷: 남기지 않았습니다.
+- 시연 영상은 남기지 않았습니다.
+
+<p align="center"><img src="docs/ui_screenshot.png" width="85%" alt="draw_tester 화면"></p>
+<p align="center">UI의 "예시 그림" 버튼(데이터셋의 사과 그림)을 넣은 화면. 2026-12-20, 최종 버전 UI를 헤드리스 Chrome으로 열어 촬영</p>
 
 ## 2. 무엇을 만들었나
 
